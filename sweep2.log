@@ -1,0 +1,5 @@
+sweep 0 relative_floor 15 bad 0 min_mass 10000000
+sweep 1 relative_floor 3 bad 0 min_mass 10000000
+sweep 2 relative_floor 0 bad 0 min_mass 10000000
+sweep 3 relative_floor 0 bad 0 min_mass 10000000
+sweep 4 relative_floor 0 bad 0 min_mass 10000000

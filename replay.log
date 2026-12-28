@@ -1,0 +1,9 @@
+atanh strict upper 0.816743519061080
+log series strict upper 0.816743519061080
+verified input hash 2c02fda9fbc2940ba89fe06878b3b7cecc5337111a9af5c3d896c49f0b4719ca
+verified updated SHA256 8f8c3428f3dea8bbf22c9255f955303b06495a3d5db7e00840049e74b20756f6
+verified final SHA256 b392e78693f119333c89640b34d76285f2c4908742faf2e49e7cb11d9c12daf6
+relative tests 531221232 minimum mass 10000000 min gap 5835200165687232480 bad 0
+relative excessive price rejected
+PASS outward absolute tests 1062312928 tight 0
+ordered excessive price rejected
